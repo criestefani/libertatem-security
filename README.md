@@ -15,7 +15,15 @@ Every finding we report comes with a test that runs and proves the impact. No se
 
 The public material behind our research notes: datasets and tests you can run yourself. If we publish a number, the data and the method to reproduce it belong here.
 
-The first material lands together with our first research note.
+## Research notes
+
+| Date | Note | Data and scripts |
+|---|---|---|
+| 2026-12-13 | [Polymarket's disputes moved to UMA's managed oracle: 27.4% of disputed proposals are reversed, not 12.1%](https://libertatem.pro/research/polymarket-disputes-moved-oracles/) | [notes/2026-12-polymarket-disputes-moved-oracles](notes/2026-12-polymarket-disputes-moved-oracles) |
+
+## License
+
+Data files are released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); scripts under the MIT License. See [LICENSE.md](LICENSE.md). If you use the data, cite the note it belongs to.
 
 ## Responsible disclosure
 

@@ -1,0 +1,25 @@
+{
+  "generatedAt": "2026-12-12T21:20:06.374Z",
+  "source": "On-chain OO_V2 DisputePrice (Polygon, keyless) — markets that ENTERED a dispute at UMA within the RECENT window. It does NOT check whether the dispute already resolved (disputes resolve within days; see disputedAtIso). Cross-referenced with the historical flip rate per CATEGORY. Detection and counts are on-chain; the CATEGORY is a title heuristic. A fact, not a prediction of the outcome.",
+  "windowDays": 30,
+  "fromBlock": 97640589,
+  "toBlock": 98936589,
+  "rawLogs": 0,
+  "disputesFound": 0,
+  "chunksFetched": 29,
+  "chunksFailed": 0,
+  "failedChunkRatio": 0,
+  "scanDegraded": false,
+  "alertsPublished": true,
+  "withheldReason": null,
+  "alerts": [],
+  "caveats": [
+    "Scan coverage is published with the data: `chunksFetched`/`chunksFailed`/`failedChunkRatio`. Above 20% failed chunks the alert list is WITHHELD rather than served as if the window had been fully scanned.",
+    "Dispute = an on-chain OO_V2 DisputePrice event (the market ENTERED a dispute within the window). It is NOT 'in dispute RIGHT NOW' — most have already resolved; this version does not pair QuestionResolved. Check the AGE (disputedAtIso).",
+    "flipRatePct = the HISTORICAL reversal frequency of the CATEGORY (not of this market) + a 95% Wilson CI. A reversal DOES change the outcome, but the direction depends on which side was proposed — it is NOT a prediction of the outcome nor a guaranteed loss.",
+    "CATEGORY = a title heuristic (classifyByTitle), not an official taxonomy; it is the join key for the rate. 'Other' is a residual bucket (a rough prior).",
+    "confidence: measured (n≥20, CI ok) · residual (Other, a mixed bucket) · insufficient (n<20 or a wide CI → directional).",
+    "disputedAtIso is APPROXIMATE (derived from the block number at ~2s/block).",
+    "Only disputes whose ancillaryData parses into a Polymarket market_id + title are included (the rest are omitted)."
+  ]
+}

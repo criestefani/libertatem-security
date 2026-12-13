@@ -1,0 +1,104 @@
+{
+  "generatedAt": "2026-12-12T09:25:29.247Z",
+  "source": "on-chain Polygon (keyless): OOv2 DisputePrice (the proposal) × adapter QuestionResolved (the final answer), paired by questionID=keccak256(ancillaryData). See docs/research/15.",
+  "window": {
+    "fromBlock": 80907820,
+    "toBlock": 98907820,
+    "blocks": 18000000,
+    "approxDays": 313
+  },
+  "scan": {
+    "chunksFetched": 543,
+    "chunksFailed": 0,
+    "scanDegraded": false,
+    "degradedFailedChunkRatio": 0.2,
+    "disputes": 403,
+    "resolved": 332,
+    "decodeErrors": 0,
+    "pairedDisputes": 332,
+    "unresolvedInWindow": 24
+  },
+  "publication": {
+    "ratesPublished": true,
+    "withheldReason": null
+  },
+  "statusTally": {
+    "flipped": 40,
+    "confirmed": 291,
+    "split": 0,
+    "unknown": 1
+  },
+  "report": {
+    "overall": {
+      "disputedResolved": 331,
+      "flipped": 40,
+      "flipRatePct": 12.1,
+      "splitCount": 0
+    },
+    "byCategory": [
+      {
+        "category": "Sports",
+        "disputedResolved": 43,
+        "flipped": 15,
+        "flipRatePct": 34.9,
+        "splitCount": 0,
+        "unknownCount": 0,
+        "insufficientSample": false
+      },
+      {
+        "category": "Other",
+        "disputedResolved": 209,
+        "flipped": 22,
+        "flipRatePct": 10.5,
+        "splitCount": 0,
+        "unknownCount": 1,
+        "insufficientSample": false
+      },
+      {
+        "category": "Geopolitics",
+        "disputedResolved": 18,
+        "flipped": 1,
+        "flipRatePct": 5.6,
+        "splitCount": 0,
+        "unknownCount": 0,
+        "insufficientSample": false
+      },
+      {
+        "category": "Politics",
+        "disputedResolved": 53,
+        "flipped": 2,
+        "flipRatePct": 3.8,
+        "splitCount": 0,
+        "unknownCount": 0,
+        "insufficientSample": false
+      },
+      {
+        "category": "Crypto",
+        "disputedResolved": 3,
+        "flipped": 0,
+        "flipRatePct": 0,
+        "splitCount": 0,
+        "unknownCount": 0,
+        "insufficientSample": true
+      },
+      {
+        "category": "Tech/Space",
+        "disputedResolved": 5,
+        "flipped": 0,
+        "flipRatePct": 0,
+        "splitCount": 0,
+        "unknownCount": 0,
+        "insufficientSample": true
+      }
+    ]
+  },
+  "caveats": [
+    "flip = the proposal of the 1st disputed cycle ≠ the final resolution (an on-chain FACT, NOT a prediction). Rate per category.",
+    "'split' (a 50/50 resolution, 0.5e18) and 'unknown' (a price outside {0,.5,1}e18) stay OUT of both the numerator and the denominator of the rate.",
+    "disputes still OPEN, or whose resolution fell outside the scan window, are excluded (unresolvedInWindow).",
+    "the sample is small by nature (a dispute is rare) — insufficientSample (a category with < 15 resolved disputes) is flagged; the OVERALL rate (large n) is robust, while the per-category rates from small cells are directional.",
+    "'Other' (the residual bucket of the by-title classifier) usually DOMINATES the disputed set — the named-category rates cover the remainder; read the relative rank, not the number on its own.",
+    "category = a by-title heuristic (over the ancillaryData); the adapters covered are in the module's list (docs 14/15).",
+    "scanDegraded=true → >20% of the chunks failed; the rates are WITHHELD (flipRatePct=null), not published."
+  ]
+}
