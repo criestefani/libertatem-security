@@ -19,6 +19,7 @@ The public material behind our research notes: datasets and tests you can run yo
 
 | Date | Note | Data and scripts |
 |---|---|---|
+| 2026-12-17 | [PoolTogether V3: the EIP-7702 delegation arrived inside the attack transaction, from a key idle for 2,268 days](https://libertatem.pro/research/pooltogether-v3-eip7702-authorization/) | [notes/2026-12-pooltogether-v3-eip7702](notes/2026-12-pooltogether-v3-eip7702) |
 | 2026-12-13 | [Polymarket's disputes moved to UMA's managed oracle: 27.4% of disputed proposals are reversed, not 12.1%](https://libertatem.pro/research/polymarket-disputes-moved-oracles/) | [notes/2026-12-polymarket-disputes-moved-oracles](notes/2026-12-polymarket-disputes-moved-oracles) |
 
 ## License
