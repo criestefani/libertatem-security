@@ -31,6 +31,9 @@ python3 count_notices.py --from-block 98888568 --to-block 98890399
 
 ## Limits
 
+Added 20 December 2026: 9,201 of the 13,104 corner markets in the two largest texts already had a 50-50 clause for
+missing data in their original rules. See [2026-12-polymarket-corner-markets](../2026-12-polymarket-corner-markets).
+
 The archive is a minimum, not a census: some block ranges failed to load in earlier sweeps. Changes made only on the
 website are not here. Public nodes are slow on these logs; the script asks for 100 blocks at a time and never skips a
 range silently.
