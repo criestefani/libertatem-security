@@ -19,6 +19,7 @@ The public material behind our research notes: datasets and tests you can run yo
 
 | Date | Note | Data and scripts |
 |---|---|---|
+| 2026-12-22 | [Five ways a market rule gives two answers: 34 cases from 12 prediction market platforms](https://libertatem.pro/research/market-rules-two-answers/) | [notes/2026-12-market-rule-splits](notes/2026-12-market-rule-splits) |
 | 2026-12-20 | [13,104 corner markets, five trades and a three-month wait for 50-50](https://libertatem.pro/research/polymarket-corner-markets/) | [notes/2026-12-polymarket-corner-markets](notes/2026-12-polymarket-corner-markets) |
 | 2026-12-19 | [33,049 rule notices, 29,041 edits: what Polymarket clarifies after a market is created](https://libertatem.pro/research/polymarket-rule-notices/) | [notes/2026-12-polymarket-rule-notices](notes/2026-12-polymarket-rule-notices) |
 | 2026-12-17 | [PoolTogether V3: the EIP-7702 delegation arrived inside the attack transaction, from a key idle for 2,268 days](https://libertatem.pro/research/pooltogether-v3-eip7702-authorization/) | [notes/2026-12-pooltogether-v3-eip7702](notes/2026-12-pooltogether-v3-eip7702) |

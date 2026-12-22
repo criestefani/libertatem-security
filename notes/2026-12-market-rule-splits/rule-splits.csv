@@ -1,0 +1,35 @@
+case,category_rater_1,category_rater_2,seen_in_more_than_one_market,pattern
+1,two_texts,two_texts,yes,The app and the public API show different rules for the same market.
+2,undefined_term,undefined_term,yes,"Wording from one type of contest was reused in another, where two of its terms have no single meaning."
+3,source_or_measure,source_or_measure,yes,One sentence settles on the publisher; the next voids the market if a data vendor is silent.
+4,two_texts,two_texts,no,The scheduled date moved after listing; the title follows the new one and the rule keeps the old.
+5,two_texts,two_texts,yes,A later date was added as an outcome; the period written in the rule still ends at the old one.
+6,undefined_term,undefined_term,yes,Two rules use an office holder to break a tie without saying which one: the incumbent or the one just elected.
+7,no_outcome,no_outcome,no,"The rule covers either event happening first, but not neither, and there is no deadline."
+8,source_or_measure,source_or_measure,yes,"A rate is called official but the named source does not publish an official rate, nor a value for the minute asked."
+9,two_texts,two_texts,no,The title gives one year and the rule text gives the year before.
+10,dates,dates,no,The market resolves after a preview event but before the public release the rule describes.
+11,source_or_measure,undefined_term,yes,"A valuation is asked for without a formula, a price source or a definition of launch."
+12,undefined_term,undefined_term,yes,A brand name covers several networks; the rule does not say which one has to close.
+13,two_texts,two_texts,no,Four markets of one type give two answers and four cutoffs for an event that is postponed.
+14,source_or_measure,source_or_measure,yes,"The data source changes if a token is not listed in time, but a preview page may count as listed."
+15,source_or_measure,source_or_measure,no,"Any one of several sources is enough, and one of them can be edited by the public."
+16,no_outcome,no_outcome,no,The rule sends three cases to an outcome that is not on the list.
+17,two_texts,two_texts,no,Two markets on the same company treat an acquisition differently.
+18,undefined_term,undefined_term,no,"A company name covers two products, and a key adjective is not defined."
+19,undefined_term,undefined_term,no,The name of the thing counted is narrower than the measurement that counts it.
+20,dates,dates,no,The listed expiry falls before the event.
+21,two_texts,two_texts,yes,The title says a procedure is eliminated; the rule pays on a single exception to it.
+22,undefined_term,two_texts,no,"A launch can mean announced, claimable or transferable; three clauses point different ways."
+23,no_outcome,no_outcome,yes,The rule does not say what happens if nobody takes the post by a date.
+24,source_or_measure,source_or_measure,no,Two official statistics with different values fit the same description.
+25,source_or_measure,source_or_measure,no,The fallback sources do not publish the thing being asked; the body that does comes last.
+26,undefined_term,undefined_term,no,The rule excludes how the asset was obtained but not the reserve made of it.
+27,two_texts,two_texts,yes,Two sections of the terms describe different tests for the same event.
+28,dates,dates,yes,"A year in the title, no date in the rule, or a rule that points to an end date nobody filled in."
+29,undefined_term,undefined_term,no,"A verb has an everyday sense and a local political sense, and each gives a different answer today."
+30,source_or_measure,two_texts,no,Two markets on the same number read different sources at different times.
+31,undefined_term,undefined_term,no,A role can mean being announced by an organisation or being on the official list.
+32,two_texts,two_texts,yes,The rule links to one venue and its last sentence excludes that kind of venue.
+33,dates,dates,yes,The question accepts answers long before the event it asks about.
+34,two_texts,two_texts,no,The title asks if a level is reached by a date; the rule reads one month only.
