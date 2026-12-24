@@ -1,0 +1,71 @@
+state,race,event_slug,questions,questions_paid,volume_usd,last_paid_utc,winning_bracket
+Alabama,governor,alabama-governor-margin-of-victory-2026,10,10,29691.25,2026-11-24T17:12:46Z,Republican 0-5%
+Alabama,senate,alabama-senate-margin-of-victory-2026,11,11,26635.51,2026-11-24T17:13:07Z,Republican 5-10%
+Alaska,senate,alaska-senate-election-margin-of-victory-final-round,12,12,79785.56,2026-11-24T16:50:31Z,Peltola 3-6%
+Arizona,governor,arizona-governor-margin-of-victory-2026,12,12,39872.26,2026-11-23T20:51:46Z,Hobbs 12-15%
+Arkansas,governor,arkansas-governor-margin-of-victory-2026,11,2,36169.27,,
+Arkansas,senate,arkansas-senate-margin-of-victory-2026,12,12,39742.77,2026-11-30T18:28:34Z,Republican 10-15%
+California,governor,california-governor-margin-of-victory-2026,11,11,25696.11,2026-12-11T21:22:21Z,Becerra 30-35%
+Colorado,governor,colorado-governor-margin-of-victory-2026,12,12,36131.67,2026-11-27T23:13:03Z,Democrat 25-30%
+Colorado,senate,colorado-senate-margin-of-victory-2026,10,10,26019.45,2026-11-27T23:16:32Z,Hickenlooper 25-30%
+Connecticut,governor,connecticut-governor-margin-of-victory-2026,10,10,32869.56,2026-12-22T15:58:12Z,Democrat 15-20%
+Delaware,senate,delaware-senate-margin-of-victory-2026,12,12,22984.85,2026-11-10T21:23:28Z,Democrat 25-30%
+Florida,governor,florida-governor-margin-of-victory-2026,12,12,160003.82,2026-11-17T18:38:34Z,Donalds 0-3%
+Florida,senate,florida-senate-margin-of-victory-2026,12,12,148008.41,2026-11-17T19:12:10Z,Moody 0-3%
+Georgia,governor,georgia-governor-election-margin-of-victory-first-round-20260805183754447,12,12,35453.79,2026-11-20T19:15:36Z,Bottoms 6-9%
+Georgia,senate,georgia-senate-election-first-round-margin-of-victory-20260804175717495,12,12,128130.75,2026-11-20T18:04:42Z,Ossoff 18%+
+Hawaii,governor,hawaii-governor-margin-of-victory-2026,12,12,41539.97,2026-11-24T19:46:31Z,Democrat 45%+
+Idaho,governor,idaho-governor-margin-of-victory-2026,13,13,40372.31,2026-11-25T07:13:37Z,Republican 20-25%
+Idaho,senate,idaho-senate-margin-of-victory-2026,12,12,26114.5,2026-11-25T01:51:56Z,Republican 20-25%
+Illinois,governor,illinois-governor-margin-of-victory-2026,10,10,21261.63,2026-12-04T18:28:56Z,Democrat 20-25%
+Illinois,senate,illinois-senate-margin-of-victory-2026,11,11,20248.99,2026-12-04T18:27:57Z,Democrat 25-30%
+Iowa,governor,iowa-governor-margin-of-victory-2026,12,0,63026.55,,
+Iowa,senate,iowa-senate-margin-of-victory-2026,12,12,120706.76,2026-11-25T02:39:05Z,Turek 3-6%
+Kansas,governor,kansas-governor-margin-of-victory-2026,12,12,59347.05,2026-12-01T23:17:34Z,Holscher 0-3%
+Kansas,senate,kansas-senate-margin-of-victory-2026,10,10,66359.66,2026-12-01T23:17:37Z,Hamilton Wins
+Kentucky,senate,kentucky-senate-margin-of-victory-2026,12,12,32825.99,2026-12-08T21:28:02Z,Republican 10-15%
+Louisiana,senate,louisiana-senate-margin-of-victory-2026,11,11,39474.0,2026-11-19T15:52:47Z,Republican 0-5%
+Maine,governor,maine-governor-margin-of-victory-2026,11,11,34469.55,2026-11-23T21:38:37Z,Democrat 15-20%
+Maine,senate,maine-senate-election-margin-of-victory-final-round,12,12,48120.46,2026-11-23T21:53:05Z,Jackson 3-6%
+Maryland,governor,maryland-governor-margin-of-victory-2026,12,12,36660.64,2026-12-05T16:25:41Z,Democrat 35-40%
+Massachusetts,governor,massachusetts-governor-margin-of-victory-2026,12,12,34292.27,2026-12-01T19:52:54Z,Democrat 25-30%
+Massachusetts,senate,massachusetts-senate-margin-of-victory-2026,12,12,25903.3,2026-12-01T19:52:54Z,Democrat 30-35%
+Michigan,governor,michigan-governor-margin-of-victory-2026,12,12,37035.29,2026-11-23T18:46:39Z,Benson 9-12%
+Michigan,senate,michigan-senate-margin-of-victory-2026,12,12,203881.17,2026-11-23T18:45:39Z,El-Sayed 6-9%
+Minnesota,governor,minnesota-governor-margin-of-victory-2026,10,10,28351.73,2026-11-19T23:09:46Z,Democrat 10-15%
+Minnesota,senate,minnesota-senate-margin-of-victory-2026,10,10,46875.05,2026-11-19T23:09:46Z,Democrat 10-15%
+Mississippi,senate,mississippi-senate-election-margin-of-victory,14,14,47006.27,2026-12-02T00:15:22Z,Colom 0.6-0.9%
+Montana,senate,montana-senate-margin-of-victory-2026,13,13,35600.23,2026-12-06T09:25:17Z,Republican 9-12%
+Nebraska,governor,nebraska-governor-margin-of-victory-2026,11,11,21905.7,2026-11-30T21:41:11Z,Republican 5-10%
+Nebraska,senate,nebraska-senate-margin-of-victory-2026,13,13,59379.74,2026-11-30T21:06:04Z,Republican 3-6%
+Nevada,governor,nevada-governor-margin-of-victory-2026,12,12,78750.22,2026-12-02T18:53:47Z,Ford 6-9%
+New Hampshire,governor,new-hampshire-governor-margin-of-victory-2026,12,0,37426.93,,
+New Hampshire,senate,new-hampshire-senate-margin-of-victory-2026,12,12,38225.72,2026-12-08T23:54:40Z,Pappas 12-15%
+New Jersey,senate,new-jersey-senate-margin-of-victory-2026,12,12,27891.03,2026-12-02T21:38:37Z,Democrat 21%+
+New Mexico,governor,new-mexico-governor-margin-of-victory-2026,10,10,25739.83,2026-11-25T07:19:25Z,Democrat 10-15%
+New Mexico,senate,new-mexico-senate-margin-of-victory-2026,12,12,27342.22,2026-11-25T07:21:57Z,Democrat 21%+
+New York,governor,new-york-governor-margin-of-victory-2026,11,11,48168.54,2026-12-10T17:03:01Z,Democrat 20-25%
+North Carolina,senate,north-carolina-senate-margin-of-victory-2026,12,12,144102.92,2026-11-24T21:50:17Z,Cooper 18%+
+Ohio,governor,ohio-governor-margin-of-victory-2026,12,12,72664.22,2026-12-05T08:44:38Z,Acton 6-9%
+Ohio,senate,ohio-senate-margin-of-victory-2026,12,12,133939.81,2026-12-05T05:54:13Z,Brown 3-6%
+Oklahoma,governor,oklahoma-governor-margin-of-victory-2026,11,11,30629.7,2026-11-12T05:30:20Z,Republican 5-10%
+Oklahoma,senate,oklahoma-senate-margin-of-victory-2026,12,12,39643.94,2026-11-12T05:30:20Z,Republican 15-20%
+Oregon,governor,oregon-governor-margin-of-victory-2026,12,0,66829.17,,
+Oregon,senate,oregon-senate-margin-of-victory-2026,11,11,30188.22,2026-12-10T19:52:08Z,Democrat 15-20%
+Pennsylvania,governor,pennsylvania-governor-margin-of-victory-2026,10,10,32486.78,2026-12-08T23:10:32Z,Democrat 20-25%
+Rhode Island,governor,rhode-island-governor-margin-of-victory-2026,11,11,52586.12,2026-11-25T02:58:33Z,Democrat 25-30%
+Rhode Island,senate,rhode-island-senate-margin-of-victory-2026,10,10,31537.09,2026-11-25T02:58:33Z,Democrat 30%+
+South Carolina,governor,south-carolina-governor-margin-of-victory-2026,10,10,32557.1,2026-11-11T03:01:49Z,Republican 0-5%
+South Carolina,senate,south-carolina-senate-margin-of-victory-2026,10,10,94129.39,2026-11-11T03:01:49Z,Andrews Wins
+South Dakota,governor,south-dakota-governor-margin-of-victory-2026,12,12,41023.13,2026-11-13T17:45:21Z,Republican 25-30%
+South Dakota,senate,south-dakota-senate-margin-of-victory-2026,13,13,41917.48,2026-11-13T17:53:22Z,Republican 20-25%
+Tennessee,governor,tennessee-governor-margin-of-victory-2026,12,0,29228.53,,
+Tennessee,senate,tennessee-senate-margin-of-victory-2026,12,12,26054.1,2026-12-02T22:07:40Z,Republican 10-15%
+Texas,governor,texas-governor-margin-of-victory-2026,12,0,106699.97,,
+Texas,senate,texas-senate-margin-of-victory-2026,12,12,997275.77,2026-12-09T00:32:38Z,Talarico 12%+
+Vermont,governor,vermont-governor-margin-of-victory-2026,10,10,61810.9,2026-11-12T18:07:53Z,Republican 5-10%
+Virginia,senate,virginia-senate-margin-of-victory-2026,12,12,25608.7,2026-12-07T20:19:10Z,Democrat 21%+
+West Virginia,senate,west-virginia-senate-margin-of-victory-2026,13,13,31294.32,2026-12-14T23:48:12Z,Republican 20-25%
+Wisconsin,governor,wisconsin-governor-margin-of-victory-2026,12,12,90387.74,2026-12-01T00:24:28Z,Crowley 6-9%
+Wyoming,governor,wyoming-governor-margin-of-victory-2026,13,13,67869.66,2026-11-10T20:29:28Z,Republican 50%+
+Wyoming,senate,wyoming-senate-margin-of-victory-2026,13,13,47159.9,2026-11-11T00:34:20Z,Republican 30-35%
