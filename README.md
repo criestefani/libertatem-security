@@ -19,6 +19,7 @@ The public material behind our research notes: datasets and tests you can run yo
 
 | Date | Note | Data and scripts |
 |---|---|---|
+| 2026-12-26 | [Two hours to dispute, says the help page. In December, two thirds of Polymarket’s answers had less](https://libertatem.pro/research/polymarket-challenge-window/) | [notes/2026-12-polymarket-challenge-window](notes/2026-12-polymarket-challenge-window) |
 | 2026-12-25 | [361 addresses can answer for Polymarket. One of them gives 44% of the answers](https://libertatem.pro/research/polymarket-proposer-concentration/) | [notes/2026-12-polymarket-proposer-concentration](notes/2026-12-polymarket-proposer-concentration) |
 | 2026-12-24 | [The legislature counts last: six governor markets are still open, but Vermont’s paid in nine days](https://libertatem.pro/research/polymarket-governor-margins/) | [notes/2026-12-polymarket-governor-margins](notes/2026-12-polymarket-governor-margins) |
 | 2026-12-23 | [Past the end date doesn’t mean late: 3,278 Polymarket markets with no proposed answer](https://libertatem.pro/research/polymarket-past-end-date/) | [notes/2026-12-polymarket-past-end-date](notes/2026-12-polymarket-past-end-date) |
