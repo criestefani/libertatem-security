@@ -32,3 +32,5 @@ Volume counts every trade since the market opened; it is not money waiting. `lat
 a script found in the rule text, and it can be a fallback date. States change: this is one reading.
 
 The compilation is CC BY 4.0 and the script is MIT (see `LICENSE.md`). Market names are Polymarket's.
+
+**Correction, 26 December:** the volume in Polymarket’s API counts shares, not dollars. A share pays at most $1, so the “$ traded” figures in this note are share counts, and what people paid was less. [How we checked](https://libertatem.pro/research/polymarket-challenge-window/).
