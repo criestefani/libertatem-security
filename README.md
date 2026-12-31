@@ -19,6 +19,7 @@ The public material behind our research notes: datasets and tests you can run yo
 
 | Date | Note | Data and scripts |
 |---|---|---|
+| 2026-12-31 | [117,150 Polymarket markets settled on a Chainlink price in a month. We compared every price with Chainlink’s signed reports, and all match](https://libertatem.pro/research/polymarket-chainlink-settlement/) | [notes/2026-12-polymarket-chainlink-settlement](notes/2026-12-polymarket-chainlink-settlement) |
 | 2026-12-30 | [When a game is called off, one account writes Polymarket’s payout price. The only address set to dispute it is a dead one](https://libertatem.pro/research/polymarket-void-price/) | [notes/2026-12-polymarket-void-price](notes/2026-12-polymarket-void-price) |
 | 2026-12-29 | [980 addresses with Polymarket’s name are on public blocklists. Four in five are on only one of three](https://libertatem.pro/research/blocklists-polymarket-lookalikes/) | [notes/2026-12-polymarket-lookalike-lists](notes/2026-12-polymarket-lookalike-lists) |
 | 2026-12-28 | [In 76 competitions, Polymarket’s new contracts came with a shorter dispute clock: 30 minutes, not two hours](https://libertatem.pro/research/polymarket-v2-dispute-clock/) | [notes/2026-12-polymarket-v2-dispute-clock](notes/2026-12-polymarket-v2-dispute-clock) |
