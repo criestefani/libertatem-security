@@ -29,8 +29,8 @@ The note says two manually saved prices very likely settled markets on the older
 
 - Transaction `0x046985012c1de549f10fd96740250f4e50b5c3ec451ef6391af556f02fec1afd` (10 September 2026, 01:22:01 UTC) saved ETH 2481.74356 and XRP 1.417602
   for 19:00:00 UTC on 9 September, with no `ReportVerified` event. Binance's 60-second averages for that minute: 2482.2830 and 1.41800 (USDT).
-- Polymarket's API (`https://gamma-api.polymarket.com/markets?slug=SLUG&closed=true`, field `closedTime`) shows these five closing at 01:22:39 or 01:22:40 UTC:
-  `eth-updown-15m-1788979500`, `eth-updown-15m-1788980400`, `eth-updown-5m-1788980100`, `xrp-updown-15m-1788979500`, `xrp-updown-15m-1788980400`.
+- Polymarket's API (`https://gamma-api.polymarket.com/markets?slug=SLUG&closed=true`, field `closedTime`) shows these eight closing at 01:22:39 or 01:22:40 UTC (corrected on 1 January 2027; we first listed five):
+  `eth-updown-15m-1788979500`, `eth-updown-15m-1788980400`, `eth-updown-5m-1788980100`, `eth-updown-5m-1788980400`, `xrp-updown-15m-1788979500`, `xrp-updown-15m-1788980400`, `xrp-updown-5m-1788980100`, `xrp-updown-5m-1788980400`.
 
 This is a match in timing. We did not trace the older contracts reading those two values.
 
